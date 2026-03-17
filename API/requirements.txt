@@ -1,0 +1,7 @@
+fastapi>=0.115.0
+uvicorn>=0.34.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+apify-client>=1.6.3
+isodate>=0.7.2
+youtube-transcript-api>=0.6.1

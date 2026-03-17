@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"D:/reels scrpt/requirements.txt\" 2>/dev/null; echo \"exit:$?\")",
+      "Bash(python:*)"
+    ]
+  }
+}
